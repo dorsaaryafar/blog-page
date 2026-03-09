@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 1440px;
+    min-height: 3531px;
+    margin-inline: auto;
+
+}
+.first-box p{
+    font-family: montserrat;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 700;
+    margin-left: 165px;
+    margin-right: 165px;
+    margin-top: 80px;
+}
+.first-box h6{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: open sans;
+    margin-left: 165px;
+    margin-top: 30px;
+
+}
+.second-box{
+
+    width: 1110px;
+    margin-right: 165px;
+    margin-left: 165px;
+}
+   
+
+.second-box img{
+     border-radius: 12px;
+    margin-bottom: 24px;
+    margin-top: 61px;
+
+}
+.third-box {
+    font-family: open sans;
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 28px;
+    margin-left: 166px;
+    margin-right: 166px;
+
+}
+.forth-box {
+    font-family: open sans;
+    font-size: 16px;
+    line-height: 28px;
+    margin-left: 166px;
+    margin-right: 166px;
+    margin-bottom: 55px;
+
+}
+.fifth-box{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+
+    margin-left: 166px;
+    margin-right: 164px;
+}
+.text-box h6{
+    font-size:20px ;
+    font-family:montserrat ;
+    font-weight:700 ;
+    line-height: 30px;
+    margin-bottom: 16px;
+}
+.text-box p{
+    font-size:16px ;
+    font-family:open sans ;
+    font-weight:400 ;
+    line-height: 28px;
+    margin-bottom: 55px;
+}
+.fifth-box img{
+    margin-top: 25px;
+    margin-bottom: 80px;
+}
+.sixth-box{
+    max-width: 1110px;
+    height: 347px;
+    border-radius: 12px;
+    background-color: #ecf1f8;
+     margin-left: 165px;
+    margin-right: 165px;
+}
+
+.sixth-box h2{
+font-size:30px ;
+font-family:montserrat ;
+font-weight:  700 ;
+line-height: 37px;
+text-align: center;
+padding-top: 96px;
+margin-left: 126px;
+margin-right: 124px;
+margin-bottom: 53px;
+
+}
+.sixth-box h6{
+font-size:20px ;
+font-family:montserrat ;
+font-weight:  700 ;
+line-height: 30px;
+text-align: center;
+
+}
+.seventh-box{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 24px;
+
+    margin-left: 166px;
+    margin-right: 164px;
+    padding-bottom: 80px;
+}
+.seventh-box .text-box{
+   width: 546px; 
+} 
+.seventh-box img{
+    width: 540px;
+    border-radius: 6px;
+    
+}
+.eighth-box h5{
+font-size:30px ;
+font-family:montserrat ;
+font-weight:700 ;
+line-height:37px ;
+margin-top: 48px;
+margin-left: 172px;
+margin-bottom: 32px;
+}
+.eighth-box img{
+    margin-left: 172px;
+}
